@@ -1,0 +1,27 @@
+.wrapper{
+    display: flex;
+    height: auto;
+    width: auto;    
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.btn{
+    color: #fff;
+    background-color: orange;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.accordion{
+    width: 500px
+}
+.item{
+    background: orange;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+}
+.title,.content{
+    color: #fff;
+}

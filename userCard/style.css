@@ -1,0 +1,12 @@
+.body{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    column-gap: 3vw;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 10vh;
+}
